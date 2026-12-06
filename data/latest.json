@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T07:57:24+00:00",
-  "local_date": "2026-12-05",
+  "generated_at": "2026-12-06T07:43:46+00:00",
+  "local_date": "2026-12-06",
   "time_windows": {
-    "today": "2026-12-05",
+    "today": "2026-12-06",
     "week_days": 7
   },
   "sources": {
@@ -3609,205 +3609,6 @@
     },
     {
       "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2611.40055v1",
-      "title": "Maxwell-Bloch Modelling of Periodic 6.7 GHz Methanol Flares. I. Stable Quiescent Emission",
-      "authors": [
-        "Toktam Rashidi",
-        "Zhejian Liu",
-        "Vahid Anari",
-        "Yoshinori Yonekura",
-        "Anna Bartkiewicz",
-        "Paweł Wolak",
-        "Fereshteh Rajabi"
-      ],
-      "abstract": "We study periodic 6.7 GHz methanol flares in four maser-hosting regions with approximately stable quiescent emission. We test whether different velocity-component profiles within a source require different pump shapes or can arise from different local responses to a common symmetric pulse shape and width. Folded profiles span narrow to broad flares and include fast-rise/slow-decay, approximately symmetric, and slow-rise/fast-decay shapes. Selected well-sampled light curves with fast-rise/slow-decay or approximately symmetric profiles are modelled with the one-dimensional Maxwell-Bloch equations. For each velocity component, the measured flare period is imposed as the repetition period of the pump-pulse train. Within each source, the modelled components share the same symmetric pulse shape and width, while their effective medium parameters may differ and the individual pulse amplitudes may vary from cycle to cycle. Coherence diagnostics classify the fitted responses as maser-tending, superradiance-tending, or superradiance using sample-specific criteria. The flare morphology and radiation regime are therefore not determined by the imposed pump-pulse form alone, but also by the local inverted column density, the relaxation and dephasing timescales, and the dynamical state of the medium.",
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "url": "http://arxiv.org/abs/2611.40055v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.40055v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2611.39995v1",
-      "title": "Special-relativistic Taylor-Couette flow: Viscous shear, radial heat conduction, and energy conservation",
-      "authors": [
-        "Ani Gelekva"
-      ],
-      "abstract": "The stationary laminar flow of a viscous relativistic fluid between two infinitely long, coaxial rotating cylinders is investigated in flat spacetime. When the zero-heat-flux approximation is extended to this geometry, the angular velocity $Ω(r)$ obeys a nonlinear equation in which the shear enters with the factor $γ^{3}$, where $γ=(1-r^{2}Ω^{2})^{-1/2}$. However, the energy equation of this model is violated by the local viscous heating rate divided by $γ$, so that a stationary state would require a local heat sink. The problem is therefore formulated in the Eckart frame with a radial heat flux. Since heat carries momentum, the angular-momentum balance then contains $γ$ instead of $γ^{3}$, together with a term proportional to the conserved energy flux. An exact integral of the temperature equation relates this flux to the wall temperatures and demonstrates that the flow is independent of the thermal conductivity $κ$ when the ratio of the wall temperatures is determined by the centripetal term of Eckart's law. This condition reduces to equal plate temperatures in planar flow and to the Tolman-Ehrenfest relation in rigid rotation, whereas for other wall temperatures the torque depends on $κ$. For a radius ratio of 2, a resting outer cylinder, and an inner wall speed of $0.9c$ ($0.99c$), the torque exceeds its classical value by a factor of $4.89$ ($134$) in the zero-heat-flux model and of $2.71$ ($23.2$) in the $κ$-independent heat-conducting solution. Both formulations reduce to the classical profile at small speeds and to the corresponding planar solutions in a narrow gap.",
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "url": "http://arxiv.org/abs/2611.39995v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39995v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2611.39966v1",
-      "title": "Can model-agnostic signal reconstruction unmask eccentricity disguised as precession in IMBH mergers?",
-      "authors": [
-        "Shubhagata Bhaumik",
-        "Johann Fernandes",
-        "Archana Pai"
-      ],
-      "abstract": "Orbital eccentricity in compact binary mergers serves as a smoking gun for dynamical formation. Massive binary black holes (BBHs), especially with remnant/component as an intermediate-mass black hole provide a suitable testbed for probing these signatures. One such candidate event was GW190521, whose merger produced a remnant intermediate-mass black hole (IMBH). However, analysing high-mass eccentric BBHs in the ground-based interferometric detector network with quasi-circular precessing waveform models poses challenges, as it can introduce severe biases in the inferred binary parameters, especially due to their short duration in the ground-based detector bands. In this work, we systematically investigate the eccentricity--precession degeneracy using a suite of non-spinning numerical relativity (NR) simulations with GW190521-like source-frame total mass spanning three mass ratios, eccentricities $e_{\\text{10Hz}} \\le 0.32$ and inclinations $ι\\in \\{0^\\circ, 90^\\circ\\}$ under both real O4a noise ($\\text{SNR} = 14.5$) and projected O5 noise ($\\text{SNR} \\approx 35$). To break this degeneracy, we use the unmodeled cWB algorithm as a model-agnostic waveform consistency test. Additionally, we introduce a tail fraction statistic, $η_{0.05}$ derived from the cWB waveform consistency test to quantify the resolvability of the mismatches between the reconstructed eccentric signal and quasi-circular, precessing parameter estimation (PE) samples. The PE results show that in realistic noise scenarios, eccentricity can be masked as spin precession, particularly for loud asymmetric systems with high eccentricity and prominent higher-order-mode content. We demonstrate that the waveform consistency test fails to capture this bias and unmask eccentricity in O4 noise scenarios. In higher SNR scenarios, the test is effective in breaking this degeneracy, given the presence of higher-order mode content.",
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "url": "http://arxiv.org/abs/2611.39966v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39966v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2611.39942v1",
-      "title": "Prior Convictions: Considerations for analysing weak gravitational-wave signals",
-      "authors": [
-        "Daniel Williams",
-        "John Veitch"
-      ],
-      "abstract": "Analysing quiet gravitational-wave signals often returns a luminosity-distance posterior which is mostly prior. For a prior uniform in Euclidean volume, the posterior has a finite mode only if the matched-filter SNR is at least $\\sqrt{8}$; below this the median and credible interval reflect the prior bounds rather than the data. Cosmologically-appropriate priors lower the threshold but do not remove it, and the Malmquist prior, which weights by the probability of detection, counts the data twice. We show that the Jeffreys prior on luminosity distance, conditioned on all other signal parameters, has no such threshold, does not double-count the data, and lets the distance be marginalised analytically and reconstructed. Reweighting its samples allows the astrophysical posterior to be recovered. We also demonstrate the use of the prior on real events: six near-threshold binary black hole candidates from O3, and the sub-threshold BNS candidate GW190531.",
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "url": "http://arxiv.org/abs/2611.39942v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39942v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2611.39727v1",
-      "title": "Constraining dark-matter-admixed hyperon stars with multimessenger observations: Implications for $f$-mode oscillations",
-      "authors": [
-        "Muqi Zhang",
-        "Xia Zhou",
-        "Xueling Mu",
-        "Zhongwen Feng"
-      ],
-      "abstract": "We investigate the stellar structure, tidal deformability, and nonradial $f$-mode oscillation frequencies of dark-matter-admixed hyperon stars, using multimessenger observations to constrain the model parameters. Within the relativistic mean-field framework, we consider six different hyperon-meson coupling schemes and adopt a single-fluid model incorporating fermionic dark matter. Our results show that variations in the hyperon-meson couplings primarily affect the equation of state at high densities and the maximum stellar mass. In the absence of dark matter, none of the six models can satisfy the mass-radius constraints of HESS J1731$-$347. The inclusion of dark matter allows all six models to satisfy these constraints within certain parameter ranges. The NICER mass-radius measurements exclude two of the six coupling schemes, while the maximum-mass requirement $M_{\\max}\\geq 2M_\\odot$ further restricts the allowed range of dark matter Fermi momentum. The remaining four models also satisfy the tidal deformability constraints from GW170817. For the observationally allowed models, the quadrupolar $f$-mode frequencies generally increase with stellar mass and dark matter Fermi momentum, with the effects of dark matter becoming more pronounced in massive neutron stars. Differences among the hyperon-meson coupling schemes are small for canonical-mass neutron stars but reach the order $100~\\mathrm{Hz}$ at higher masses. These findings demonstrate that multimessenger observations can effectively constrain the parameter space of dark-matter-admixed hyperon star models, while $f$-mode oscillations provide complementary dynamical information that may help distinguish between microscopic models with similar static properties.",
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "url": "http://arxiv.org/abs/2611.39727v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39727v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2611.39612v1",
-      "title": "On the polarisation of large-amplitude relativistic Alfven waves in magnetohydrodynamics and force-free degenerate electrodynamics",
-      "authors": [
-        "Serguei S. Komissarov"
-      ],
-      "abstract": "It is known that in relativistic magnetohydrodynamics, Alfven waves are generally elliptically polarised and that in some special inertial frames their polarisation reduces to circular. In contrast, the polarisation of Alfven waves in magnetodynamics (force-free degenerate electrodynamics), which can be interpreted as magnetohydrodynamics in the limit of infinitely high plasma magnetisation, Alfven waves have linear polarisation. To resolve this apparent conflict, the properties of relativistic Alfven waves are re-examined, paying particular attention to the rest frame of undisturbed plasma through which these waves propagate. It is shown that in this frame, the polarisation of Alfven waves is always elliptical, reducing to circular only in the Newtonian limit. As plasma magnetisation increases, the polarisation ellipse becomes highly elongated, with its eccentricity approaching unity, and its major axis growing in size without limit. This explains why Alfven waves are linearly polarised in magnetodynamics. The inertial frames where magnetohydrodynamic Alfven waves have circular polarisation are not comoving with the undisturbed plasma, and in the limit of infinite magnetisation, either their speed reaches the speed of light, or the Alfven wave reduces to pure electromagnetic wave.",
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "url": "http://arxiv.org/abs/2611.39612v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39612v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2611.39607v1",
-      "title": "Energy Dependent Variability Properties of MAXI J1820+070 as Observed by NICER and AstroSat",
-      "authors": [
-        "Mary Bosco",
-        "V. Jithesh",
-        "Akash Garg",
-        "Ranjeev Misra"
-      ],
-      "abstract": "We present broadband spectral and temporal studies of the black hole X-ray binary MAXI J1820+070 using nearly simultaneous observations from NICER and AstroSat. The combined NICER/XTI and AstroSat/LAXPC spectra in the 0.7-30 keV band were fitted with a model comprising disk emission and a Comptonizing component. The source was found to be in the hard state in the first epoch, the high-soft state during the second, and the quiescent state during the third. The power density spectrum of epoch 1 was modeled using multiple Lorentzians, confirming three prominent features at $\\sim$50 mHz, $\\sim$84 mHz, and $\\sim$3 Hz. The energy-dependent fractional rms and time lag spectra corresponding to these features were modeled, accounting for variations in disk and coronal parameters, as well as the time delays between them. The modeling reveals that perturbations at all three frequencies in epoch 1 originate in the disk and propagate inward, with travel timescales that are strongly frequency-dependent. The variations in the coronal parameters are larger than those in the disk, indicating that the corona plays a dominant role in shaping the observed variability in epoch 1. For epoch 2, energy-dependent variability properties were studied at $\\sim$0.1 Hz. The broad energy coverage afforded by the combination of NICER and AstroSat data proved essential in getting a more complete physical picture of the variability mechanism.",
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "url": "http://arxiv.org/abs/2611.39607v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39607v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2611.39452v1",
-      "title": "Impact of a fermionic dark-matter core on the structure, tidal deformability, and moment of inertia of neutron stars",
-      "authors": [
-        "A. R. Sarma",
-        "A. C. Khunt",
-        "V. K. Ojha"
-      ],
-      "abstract": "Dark matter (DM) accumulated inside neutron stars can alter their observable properties. We model such stars as two perfect fluids coupled only through gravity: $β$-equilibrated nucleonic matter described by the HPU-3 relativistic mean-field equation of state, and self-interacting fermionic DM described by a Walecka-type model. For DM mass fractions $\\FDM=0$--$10\\%$ we compute mass--radius sequences, tidal deformabilities and moments of inertia. In all stars with $M\\geq0.6\\,\\Msun$ the DM forms a core that makes the star more compact. Raising $\\FDM$ to $10\\%$ lowers the maximum mass from $2.351$ to $2.115\\,\\Msun$ and shrinks a $1.4\\,\\Msun$ star from $13.44$ to $12.64$~km, while $Λ_{1.4}$ falls from $728$ to $461$. HPU-3 alone is too stiff for GW170817 ($\\tildeΛ\\simeq840$--$850$ against the 90\\% bound $\\tildeΛ\\leq720$), but $\\FDM\\gtrsim3\\%$ restores agreement while the maximum mass stays above $2.1\\,\\Msun$, consistent with PSR~J0348+0432 and PSR~J0740+6620. Tidal data alone therefore cannot distinguish a stiff nucleonic star with a few percent of DM from a softer star without DM. For the softer SLy EoS the heavy pulsars limit $\\FDM$ to about $1.7\\%$. The results are robust across the $1σ$ range of the DM parameters; DM particles lighter than about $0.5$~GeV instead form a halo. For co-rotating fluids the I--Love relation remains universal to better than $1\\%$, whereas the compactness--Love relation shifts by up to $2.5\\%$.",
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "url": "http://arxiv.org/abs/2611.39452v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39452v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2611.39437v1",
-      "title": "State-Space Modeling of X-Ray Spectral Component Variations in a Black Hole Binary",
-      "authors": [
-        "Tomoki Omama",
-        "Masahiro Tsujimoto",
-        "Makoto Uemura"
-      ],
-      "abstract": "Observed multi-band X-ray light curves of celestial objects are often mixtures of multiple spectral components with different physical origins. This spectral mixture has been a major challenge in conventional timing analysis. We propose a framework for joint spectral and timing modeling, which integrates spectral constraints into a dynamic factor model within the state-space framework. Instead of analyzing the observed multi-band light curves, this framework allows us to evaluate the time- and frequency-domain behaviors of the latent variables that represent the assumed physical spectral components. Applying this framework to Neutron Star Interior Composition Explorer (NICER) observations of the black hole binary MAXI J1820$+$070 in the low/hard state, we estimate the variability of three modeled components: Comptonization, disk blackbody, and soft excess. Based on this decomposition, we identify signal propagation in the sequence of disk $\\rightarrow$ Comptonization $\\rightarrow$ soft excess, with discrete time lags of 0.1~s and 0.2~s relative to the disk. These timescales consistently point to a truncated accretion disk at a radius of $\\sim 100 r_{\\rm g}$, in agreement with previous studies. This framework is widely applicable to data taken with photon-counting detectors, offering a robust approach to characterizing the variability of physical components.",
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "url": "http://arxiv.org/abs/2611.39437v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39437v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2611.39361v1",
-      "title": "Photospheric Emission of an Accelerating/a Decelerating Relativistic Jet",
-      "authors": [
-        "Hao-Qiang Zhang",
-        "Da-Bin Lin",
-        "Guo-Yu Li",
-        "Zhi-Lin Chen"
-      ],
-      "abstract": "In the gamma-ray bursts (GRBs), Compton scattering near the photosphere plays a crucial role in shaping the observed jet emission. Previous studies have considered the propagation of photons in a coasting relativistic jet. While previous studies have primarily focused on coasting relativistic jets, the behavior of photons in accelerating or decelerating jets has remained relatively unexplored. In this work, we investigate the photospheric emission of an accelerating/a decelerating relativistic jet, with the Lorentz factor $Γ$ described as $Γ\\propto r^δ$, where $r$ is the distance relative to the central engine of the GRB and $δ$ is the index. We derive an analytical solution showing that, when the optical depth is larger than unity, the comoving photon energy evolves as $ε'(r) \\propto r^{-(2+δ)/3}$, which differs significantly from the coasting jet scenario. Using Monte Carlo Radiation Transfer (MCRaT) simulations, we numerically track the energy evolution of photons, which confirms our analytical results for $τ\\gg 1$ but reveals a deviation from the previously assumed power-law form near $τ\\approx 1$. Furthermore, we calculate the resulting radiation spectra and find that, compared to coasting jets, the spectrum significantly broadens in decelerating jets ($\\rmδ= -1/3$) while narrowing in accelerating jets ($\\rmδ= 1/3$). We find that this spectral broadening is primarily driven by the weakening of relativistic beaming in a decelerating jet.",
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "url": "http://arxiv.org/abs/2611.39361v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39361v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2611.39258v1",
-      "title": "Energy budget for magnetic field amplification in long-lived neutron star merger remnants",
-      "authors": [
-        "Jin-Liang Jiang",
-        "Ming-Zhe Han"
-      ],
-      "abstract": "The upper limit of magnetic field amplification in binary neutron star (BNS) mergers remains unknown. Here we address the limit set by the differential rotation of the remnant. Three processes are widely known to convert the energy stored in differential rotation into magnetic energy and drive the merger remnant into uniform rotation: winding, the magnetorotational instability (MRI), and the Tayler--Spruit instability (TSI). Because these processes are effectively activated only in a differentially rotating remnant, the energy difference between the differentially rotating configuration and its uniformly rotating counterpart provides an upper limit on the electromagnetic (EM) energy that they can generate. Using simulation results for different equations of state, and taking into account different angular momentum loss mechanisms for the post-merger remnant, we find an energy reservoir of $(3$--$7)\\times10^{52}~\\mathrm{erg}$ for spinning the differentially rotating remnant down to uniform rotation, which sets an upper limit on the magnetic field of $(2$--$4)\\times10^{17}~\\mathrm{G}$ that can be amplified by differential rotation and leaves ample room for simulations of magnetic field amplification in the BNS merger remnant. The non-collapsing remnants also retain a rotation frequency of $1$--$1.4~\\mathrm{kHz}$ and an energy reservoir of uniform rotation of $(4$--$12)\\times10^{52}~\\mathrm{erg}$, comparable to or up to a few times larger than the braking energy of the differential rotation; this energy is to be injected into the surrounding environment and can power luminous EM transients. These results can be tested by future ultra-high-resolution numerical simulations.",
-      "published": "2026-11-29",
-      "updated": "2026-11-29",
-      "url": "http://arxiv.org/abs/2611.39258v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39258v1"
-    },
-    {
-      "source": "arxiv",
       "source_label": "arXiv hep-ph",
       "category": "hep-ph",
       "source_url": "https://arxiv.org/list/hep-ph/recent",
@@ -4585,23 +4386,6 @@
       "source_label": "arXiv hep-ph",
       "category": "hep-ph",
       "source_url": "https://arxiv.org/list/hep-ph/recent",
-      "id": "arXiv:2612.04487v1",
-      "title": "Fermion-Monopole Scattering: From Instantons to Rotor and Back",
-      "authors": [
-        "Hao Geng",
-        "Zekai Wang"
-      ],
-      "abstract": "It has recently been confirmed that Abelian instantons and the fermion-rotor model produce the same anomalous Callan-Rubakov correlators in the weak-coupling and low-energy limit. Their relation is less clear for single-fermion scattering, where the monopole unitarity puzzle concerns the identity of the outgoing state. We extend the Abelian instanton analysis from a Dirac monopole to a smooth 't Hooft-Polyakov monopole. The resulting gauge-invariant low-energy theory retains both the photon and the dynamical phase of the W-boson condensate inside the monopole core. In the weak-coupling and point-core limit, we exhibit SU(2) instantons that reduce to winding configurations of the compact rotor, with matching effective actions and fermion zero-mode wavefunctions. We call these configurations $\\textit{isorotation instantons}$. Both the instantons and the winding rotor configurations are on shell even in the absence of fermion insertions. In both descriptions, the fermion zero modes generate the 't Hooft vertices responsible for the anomalous Callan-Rubakov correlators. We also construct an explicit dictionary between rotor operators and operators in the gauge-invariant theory. The rotor twist combines the phase of the W-boson condensate at the time the fermion crosses the core with a Wilson line along its outgoing trajectory. Only the zero-winding sector contributes to the twist-dressed fermion two-point function, which reduces to the free chiral propagator in the weak-coupling and low-energy limit. This dictionary gives an explicit four-dimensional uplift of the twist-dressed outgoing fermion. The non-instantonic two-point function resolves the monopole unitarity puzzle while preserving electric charge and flavor quantum numbers.",
-      "published": "2026-12-02",
-      "updated": "2026-12-02",
-      "url": "http://arxiv.org/abs/2612.04487v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.04487v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv hep-ph",
-      "category": "hep-ph",
-      "source_url": "https://arxiv.org/list/hep-ph/recent",
       "id": "arXiv:2612.04478v1",
       "title": "Gravitational Waves from an Early Matter Era: Into the Nonlinear Regime",
       "authors": [
@@ -4613,6 +4397,23 @@
       "updated": "2026-12-02",
       "url": "http://arxiv.org/abs/2612.04478v1",
       "pdf_url": "https://arxiv.org/pdf/2612.04478v1"
+    },
+    {
+      "source": "arxiv",
+      "source_label": "arXiv hep-ph",
+      "category": "hep-ph",
+      "source_url": "https://arxiv.org/list/hep-ph/recent",
+      "id": "arXiv:2612.04487v1",
+      "title": "Fermion-Monopole Scattering: From Instantons to Rotor and Back",
+      "authors": [
+        "Hao Geng",
+        "Zekai Wang"
+      ],
+      "abstract": "It has recently been confirmed that Abelian instantons and the fermion-rotor model produce the same anomalous Callan-Rubakov correlators in the weak-coupling and low-energy limit. Their relation is less clear for single-fermion scattering, where the monopole unitarity puzzle concerns the identity of the outgoing state. We extend the Abelian instanton analysis from a Dirac monopole to a smooth 't Hooft-Polyakov monopole. The resulting gauge-invariant low-energy theory retains both the photon and the dynamical phase of the W-boson condensate inside the monopole core. In the weak-coupling and point-core limit, we exhibit SU(2) instantons that reduce to winding configurations of the compact rotor, with matching effective actions and fermion zero-mode wavefunctions. We call these configurations $\\textit{isorotation instantons}$. Both the instantons and the winding rotor configurations are on shell even in the absence of fermion insertions. In both descriptions, the fermion zero modes generate the 't Hooft vertices responsible for the anomalous Callan-Rubakov correlators. We also construct an explicit dictionary between rotor operators and operators in the gauge-invariant theory. The rotor twist combines the phase of the W-boson condensate at the time the fermion crosses the core with a Wilson line along its outgoing trajectory. Only the zero-winding sector contributes to the twist-dressed fermion two-point function, which reduces to the free chiral propagator in the weak-coupling and low-energy limit. This dictionary gives an explicit four-dimensional uplift of the twist-dressed outgoing fermion. The non-instantonic two-point function resolves the monopole unitarity puzzle while preserving electric charge and flavor quantum numbers.",
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "url": "http://arxiv.org/abs/2612.04487v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04487v1"
     },
     {
       "source": "arxiv",
@@ -5357,26 +5158,6 @@
       "source_label": "arXiv hep-ph",
       "category": "hep-ph",
       "source_url": "https://arxiv.org/list/hep-ph/recent",
-      "id": "arXiv:2612.02566v1",
-      "title": "A recipe for computing soft corrections to Higgs production at N$^4$LO in QCD",
-      "authors": [
-        "Sumit Banik",
-        "Xin Guan",
-        "Bernhard Mistlberger",
-        "Michael S. Ruf",
-        "Adi Suresh"
-      ],
-      "abstract": "We present a framework for computing partonic contributions to the inclusive gluon-fusion Higgs boson production cross section at hadron colliders at next-to-next-to-next-to-next-to-leading order (N$^4$LO) in QCD. In particular, we compute the contribution to the inclusive and differential threshold soft function from the interference of one-loop amplitudes for Higgs boson production in association with two partons, working in the heavy-top effective theory. We outline in detail our computational strategy and present our results in electronically readable ancillary files. We discuss our approach to integrand expansions, partial fraction decomposition, evaluating soft integrals, dimensional recurrence relations, and differential equations for soft, differential phase-space master integrals. We also introduce a general approach to construct uniform transcendental bases for single-scale Feynman integrals. To compute required master integrals, we develop a new eikonal variant of the auxiliary mass flow method that introduces the auxiliary mass directly into the linear propagators and enables us to reconstruct the analytic coefficients from high-precision numerical values using the PSLQ algorithm. Independently, we also evaluate the inclusive master integrals using Mellin--Barnes representations, providing a stringent cross-check of our auxiliary mass flow results.",
-      "published": "2026-12-01",
-      "updated": "2026-12-01",
-      "url": "http://arxiv.org/abs/2612.02566v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.02566v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv hep-ph",
-      "category": "hep-ph",
-      "source_url": "https://arxiv.org/list/hep-ph/recent",
       "id": "arXiv:2612.02570v1",
       "title": "Asymptotic Generalized Symmetries",
       "authors": [
@@ -5391,6 +5172,26 @@
       "updated": "2026-12-01",
       "url": "http://arxiv.org/abs/2612.02570v1",
       "pdf_url": "https://arxiv.org/pdf/2612.02570v1"
+    },
+    {
+      "source": "arxiv",
+      "source_label": "arXiv hep-ph",
+      "category": "hep-ph",
+      "source_url": "https://arxiv.org/list/hep-ph/recent",
+      "id": "arXiv:2612.02566v1",
+      "title": "A recipe for computing soft corrections to Higgs production at N$^4$LO in QCD",
+      "authors": [
+        "Sumit Banik",
+        "Xin Guan",
+        "Bernhard Mistlberger",
+        "Michael S. Ruf",
+        "Adi Suresh"
+      ],
+      "abstract": "We present a framework for computing partonic contributions to the inclusive gluon-fusion Higgs boson production cross section at hadron colliders at next-to-next-to-next-to-next-to-leading order (N$^4$LO) in QCD. In particular, we compute the contribution to the inclusive and differential threshold soft function from the interference of one-loop amplitudes for Higgs boson production in association with two partons, working in the heavy-top effective theory. We outline in detail our computational strategy and present our results in electronically readable ancillary files. We discuss our approach to integrand expansions, partial fraction decomposition, evaluating soft integrals, dimensional recurrence relations, and differential equations for soft, differential phase-space master integrals. We also introduce a general approach to construct uniform transcendental bases for single-scale Feynman integrals. To compute required master integrals, we develop a new eikonal variant of the auxiliary mass flow method that introduces the auxiliary mass directly into the linear propagators and enables us to reconstruct the analytic coefficients from high-precision numerical values using the PSLQ algorithm. Independently, we also evaluate the inclusive master integrals using Mellin--Barnes representations, providing a stringent cross-check of our auxiliary mass flow results.",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "url": "http://arxiv.org/abs/2612.02566v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02566v1"
     },
     {
       "source": "arxiv",
