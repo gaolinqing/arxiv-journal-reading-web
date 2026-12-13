@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T14:53:22+00:00",
-  "local_date": "2026-12-12",
+  "generated_at": "2026-12-13T13:33:10+00:00",
+  "local_date": "2026-12-13",
   "time_windows": {
-    "today": "2026-12-12",
+    "today": "2026-12-13",
     "week_days": 7
   },
   "sources": {
@@ -19,7 +19,7 @@
     "prl_fallback": "Disabled by default because Crossref cannot identify the APS PRL section exactly."
   },
   "warnings": [
-    "PRL is manual: APS blocks scripted access (APS PRL page returned a Cloudflare challenge instead of article HTML.). Open the PRL source directly: https://journals.aps.org/prl/recent?toc_section%5B%5D=cosmology-astrophysics-and-gravitation"
+    "PRL is manual: APS blocks scripted access (HTTP Error 403: Forbidden). Open the PRL source directly: https://journals.aps.org/prl/recent?toc_section%5B%5D=cosmology-astrophysics-and-gravitation"
   ],
   "papers": [
     {
@@ -2854,181 +2854,6 @@
       "updated": "2026-12-07",
       "url": "http://arxiv.org/abs/2612.10161v1",
       "pdf_url": "https://arxiv.org/pdf/2612.10161v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.11845v1",
-      "title": "Fourier Frequency-Dependent Inter-Band X-ray Time Lags in the Blazar Mrk 421 Using AstroSat",
-      "authors": [
-        "Agniva Roychowdhury",
-        "Susmita Das",
-        "Ritaban Chatterjee",
-        "Gulab C. Dewangan"
-      ],
-      "abstract": "We present the results of our analysis of 500 ks X-ray light curves of Mrk 421 from the Soft X-ray Imaging Telescope and the Large Area X-Ray Proportional Counter instrument onboard the Indian space telescope \\textit{AstroSat} during January 2017 and April 2019. Our observation covered a broad range of energies from 0.7 to 20 keV, where, among three different energy bands, we find evidence of zero lag in 2017 and hard lags of $\\sim$ few hours in 2019. Since during these epochs X-ray emission from Mrk 421 has predominantly been synchrotron, we propose that our result is a manifestation of the energy dependence of the acceleration and synchrotron cooling timescales, where the dominant emission timescale determines the sign of the lag. We further carry out a Fourier-resolved lag analysis and find that the inter-band time delays between Fourier frequencies are consistent with zero for the 2017 epoch and log-linearly decrease to zero as a function of Fourier frequency in 2019. A change in sign of lag with Fourier frequency is usually observed in Seyfert galaxies as an X-ray reverberation lag, and recent developments in theoretical modelling of jet emission from blazars report similar occurrences. We predict that such a phenomenon, although not a statistically significant finding in this work, can naturally arise due to velocity stratification in the blazar jet.",
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "url": "http://arxiv.org/abs/2612.11845v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11845v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.09955v1",
-      "title": "Hyperboloidal evolution of binary black hole systems",
-      "authors": [
-        "Hengrui Zhu",
-        "János Östör"
-      ],
-      "abstract": "Gravitational radiation is unambiguously defined only at future null infinity, yet numerical-relativity simulations of binary black hole mergers typically reach it by extrapolation or by a separate characteristic evolution. We report on successful free evolutions of the Z4c system in AthenaK on three-dimensional compactified hyperboloidal slices where both the moving punctures and future null infinity are captured, and the latter is an evolved regular boundary surface on our grid. First, we demonstrate stable gauge evolution of a single black hole starting from wormhole data, and by reconstructing its Penrose diagram we show that the evolving hyperboloidal slice remains horizon penetrating and settles toward a trumpet while remaining regular at null infinity. Second, we present a nearly head-on evolution of an equal-mass black hole binary with aligned dimensionless spins $χ=0.5$, in three dimensions with no symmetry assumptions. The Bondi news and the gravitational strain can be directly read off at null infinity and supertranslated to the superrest frame of the remnant. Finally, we show that the waveform, the constraints, and the consistency conditions at future null infinity converge appropriately under refinement. Hyperboloidal evolution is thus shown to be a practical route towards accurate binary black hole waveforms.",
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "url": "http://arxiv.org/abs/2612.09955v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.09955v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.09924v1",
-      "title": "Immersive Visualization and Virtual Reality in Astrophysics: New Approaches to Scientific Exploration and Communication",
-      "authors": [
-        "Salvatore Orlando",
-        "Simona Ottaviano"
-      ],
-      "abstract": "Advances in numerical simulations of astrophysical phenomena are generating increasingly complex and multidimensional datasets, making visualization a fundamental component of modern astrophysical research. Beyond its traditional communicative role, scientific imaging is increasingly recognized as a tool for scientific understanding, supporting the exploration, interpretation, and analysis of astrophysical phenomena. In this context, immersive technologies such as Virtual Reality (VR) provide new ways to interact with simulations, enabling more intuitive analyses of spatial structures, dynamical processes, and multi-wavelength information. This paper examines how immersive visualization can complement established methods for analyzing and communicating astrophysical data, drawing on the experience of the 3DMAP-VR project. Through examples ranging from interactive 3D models to proof-of-concept tools for volumetric rendering and VR-triggered data interrogation, we discuss the opportunities and limitations of immersive approaches. These examples demonstrate the technical feasibility of integrating VR into astrophysical workflows and illustrate its potential for exploring complex spatial structures. However, the extent to which immersion improves scientific performance over conventional desktop visualization remains an open question that requires controlled, task-specific evaluation. We also discuss how simulation-based representations can be adapted for education and public engagement while preserving transparency about their scientific origin and fidelity.",
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "url": "http://arxiv.org/abs/2612.09924v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.09924v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.09829v1",
-      "title": "Constraining the Geometry of Little Red Dots from their Scattering-Broadened Emission Lines",
-      "authors": [
-        "Elisha Modelevsky",
-        "Re'em Sari",
-        "Eliot Quataert"
-      ],
-      "abstract": "The broad Balmer emission lines (\\(\\text{FWHM} \\sim 1000\\text{--}3000\\;{\\rm km\\;s^{-1}}\\)) of JWST's ``Little Red Dots'' (LRDs) are widely attributed to thermal electron (Thomson) scattering in dense gas envelopes around accreting black holes. We systematically compare three basic scattering geometries---backlit, reflection, and intrinsic formation---and show that each exhibits distinct spectral signatures and observational challenges. \\textbf{(1)}~Backlit: a narrow line, transmitted through an external scattering screen, acquires an exponential profile \\(e^{-|v|/w}\\) with a width \\(w\\sim0.8τv_e\\) (where \\(v_e\\) is the electron thermal speed and \\(τ\\) is the scattering optical depth); matching observed LRD widths requires fine-tuning the optical depth to \\( 1 \\lesssim τ\\lesssim 3 \\). \\textbf{(2)}~Reflection off an optically thick scattering medium avoids the fine-tuning of \\(τ\\), producing FWHMs of \\(\\sim 3 v_e\\) with \\(v^{-2}\\) wings, and potentially imprinting strong, frequency-dependent linear polarization. In both extrinsic geometries (backlit and reflection), the source must be intrinsically X-ray weak, identical profiles are predicted across all hydrogen transitions (at odds with some observations), and wing symmetry is hard to reconcile with observed outflow velocities. \\textbf{(3)}~Intrinsic line formation within an optically thick photosphere produces FWHMs of a few \\(v_e\\) in a broken power-law profile rather than an exponential, naturally preserves wing symmetry in outflows, allows transition-dependent line shapes, and completely obscures internal X-rays. Thus, current observations which find a limited range of line widths, wing symmetry, profile differences across hydrogen transitions in the same LRD, and X-ray non-detections favor the geometry of intrinsic line formation.",
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "url": "http://arxiv.org/abs/2612.09829v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.09829v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.09729v1",
-      "title": "New constraints on hadronic Galactic sources using IceCube data",
-      "authors": [
-        "Vittoria Vecchiotti"
-      ],
-      "abstract": "IceCube has recently reported a high-significance detection of Galactic neutrino emission using spatial and spectral template fitting. Among the considered models, CRINGE predicts a neutrino flux compatible with the measured emission level. The CRINGE model accounts for both the diffuse neutrino emission, produced by cosmic-ray interactions during propagation through the interstellar medium, and the contribution from neutrino sources. However, its diffuse emission was derived before the latest LHAASO measurements of the CR proton spectrum, while its source component relies on an estimate of the unresolved gamma-ray source flux based on the H.E.S.S. detector sensitivity. The latter assumes that all unresolved gamma-ray sources are hadronic, while neglecting a possible hadronic contribution from resolved sources. We aim to constrain the fraction of Galactic gamma-ray source emission produced by hadronic interactions using the latest IceCube data. We revise the CRINGE source component by assuming that only a fraction $η$ of the total gamma-ray flux from Galactic sources above TeV energies is produced by hadronic interactions. We also update the CRINGE diffuse emission component to account for the latest LHAASO measurements of the Galactic cosmic-ray proton spectrum. We show that the apparent agreement between the original CRINGE prediction and the IceCube measurement is accidental, resulting from the assumptions adopted for both the source and diffuse emission components. With our updated model, we find that $\\sim13 \\%$ of the total gamma-ray emission from Galactic sources has a hadronic origin. Our results are also compatible with independent IceCube measurements that do not rely on template fitting.",
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "url": "http://arxiv.org/abs/2612.09729v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.09729v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.09673v1",
-      "title": "Removing bright A-team sources from MWA Phase II drift-scan visibilities with a delay-fringe-rate filter",
-      "authors": [
-        "Abhik Ghosh"
-      ],
-      "abstract": "Bright off-axis radio sources are a leading systematic in 21-cm power-spectrum measurements with wide-field arrays. In the Murchison Widefield Array (MWA) Phase II drift scan of project G0031, Fornax A dominates the foregrounds for pointing centres (PCs) at right ascension $α\\approx 22^\\circ$ - $70^\\circ$. We adapt a delay-fringe-rate (DFR) source-subtraction filter to the compact MWA, where an off-axis source is separable in delay on only a few percent of the baselines. The shape of each source is fixed, and its apparent spectrum is fitted to every snapshot. We subtract five A-team sources (Fornax A, Pictor A, the Crab, Hydra A and Cygnus A) from all 163 PCs on ten nights (1391 snapshots). The fitted flux of Fornax A follows the primary beam through the sidelobe, null and main lobe, peaking at $410 \\pm 52$ Jy. Where Fornax A is in the main lobe, it accounts for 75% of the coherent power at $k_{\\parallel}$ below 0.1 times the horizon limit and 91 - 92% at 0.1 - 1.0 times the horizon; each of the other four sources accounts for at most 5%. The fractions removed by individual sources add up to the total, to within 0.4 percentage points. Above the wedge the subtraction removes up to 5.6% of the power, and the $Δ^2$ upper limits improve by up to 25% at $k \\approx 0.9\\,h$Mpc$^{-1}$. Injection tests show that simulated signals with flat and $k^{-2}$ power spectra pass unchanged, to better than 0.01% in the EoR window.",
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "url": "http://arxiv.org/abs/2612.09673v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.09673v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.09616v1",
-      "title": "Can the low-mass companion of PSR J1856-0039 be a thermonuclear electron-capture supernova remnant?",
-      "authors": [
-        "Haifan zhu",
-        "Mariano Méndez",
-        "Wei Wang",
-        "Pengfu Tian"
-      ],
-      "abstract": "PSR~J1856$-$0039 is a 2.36-hr binary whose unseen companion has a mass of $1.185\\pm0.022\\,M_\\odot$. The system has been interpreted as a double neutron star. We examine whether the companion could instead be a massive white dwarf formed in a thermonuclear electron-capture supernova (tECSN). We reconstruct the post-explosion orbit by evolving the observed binary backward under gravitational-wave emission over assumed formation ages of 0--1~Gyr. The reconstructed orbits constrain the pre-explosion binary and the kick imparted to the remnant. The pre-explosion mass and period of a published binary-evolution model ($1.39\\,M_\\odot$ and 2.71~hr) admit an orbital solution with a minimum kick of $23\\,{\\rm km\\,s^{-1}}$ at the upper geometric age limit of about 173~Myr. If the nominal $5.9^\\circ$ angle inferred from polarization is attributed to a kick-induced orbital tilt, the minimum kick rises to about $68\\,{\\rm km\\,s^{-1}}$; this inference is model dependent. At the same pre-explosion period, the ejecta and remnant masses of a separate tECSN calculation that leaves a $1.21\\,M_\\odot$ oxygen-neon-iron white dwarf also give viable orbital solutions. A tECSN origin is compatible with the orbital constraints. Whether the binary-evolution progenitor actually undergoes such a deflagration and produces the required remnant mass, mass loss, and recoil remains to be determined.",
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "url": "http://arxiv.org/abs/2612.09616v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.09616v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.09584v1",
-      "title": "Timing Error Calibration and Local Density Requirements for Dynamical Friction in Black Hole X-Ray Binaries",
-      "authors": [
-        "Haoyi Xie",
-        "Bo Wang"
-      ],
-      "abstract": "The reported orbital decay of A0620-00, XTE J1118+480, and Nova Muscae 1991 has motivated dense dark matter spikes as a source of dynamical friction. We use their historical conjunction timings to determine how uncertainty in the timing errors affects the collisionless background density required to supply the residual decay after gravitational radiation. We compare the published timing errors, fixed residual rescaling, and marginalization over the error scale. The scale applies to all timings for A0620-00 and Nova Muscae 1991 and to the last five for XTE J1118+480, following the timing studies. With a log-uniform prior on $[0.2,5]$, the median local density requirements are $0.76$, $15.90$, and $12.70$ in units of $10^{-12}$ g cm$^{-3}$. The central 95% interval crosses zero for Nova Muscae. Restricting the scale to $[1,5]$ also gives an interval that crosses zero for A0620-00. At a specified density slope, the timing information determines a required amplitude for comparison with formation models. Under the adopted halo matching, an $r^{-3/2}$ cusp supplies substantially less than the median drag requirement, whereas an undepleted $r^{-7/3}$ spike supplies more. A shallow profile with a free normalization requires an outer break to preserve a black-hole-dominated potential. These results connect timing calibration to explicit local requirements for static dynamical-friction models.",
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "url": "http://arxiv.org/abs/2612.09584v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.09584v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.09452v1",
-      "title": "Lepton Loading and Radio Loudness of Active Galactic Nucleus Jets",
-      "authors": [
-        "Rin Oikawa",
-        "Kenji Toma",
-        "Shigeo S. Kimura"
-      ],
-      "abstract": "The origin of radio-emitting leptons in active galactic nucleus (AGN) jets remains uncertain. Magnetic reconnection near the black hole can generate high-energy photons that interact to produce electron--positron pairs. In our previous work, general relativistic ray-tracing calculations showed that this mechanism can supply sufficient leptons to explain the radio emission of M87 jet in a magnetically arrested disk (MAD). In this Letter, we perform a systematic parameter survey and develop a semi-analytic model that reproduces the numerical results. Our model predicts a strong dependence of the jet radio luminosity on the mass accretion rate and the magnetic flux threading the horizon. We find that the observed radio luminosities of radio-loud AGNs with spatially resolved jets are consistent with the MAD state, whereas the weak radio emission from AGNs without spatially resolved jets can be explained by the standard and normal evolution (SANE) state. For Sgr A*, the extremely low accretion rate leads to inefficient pair loading even in the MAD, consistent with the nondetection of a persistent radio jet. Future high-resolution VLBI observations, combined with simultaneous observations from X-rays to TeV gamma rays, could help identify the origin of leptons in black hole jets.",
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "url": "http://arxiv.org/abs/2612.09452v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.09452v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.11840v1",
-      "title": "Probing the Density-Dependent MIT Bag Model in Hybrid Stars: Structural, Rotational, and Oscillation Signatures",
-      "authors": [
-        "Monmoy Molla",
-        "Mehedi Kalam",
-        "Masum Murshid"
-      ],
-      "abstract": "We study how a density-dependent MIT bag pressure in the quark phase imprints on the observable properties of hybrid stars (HSs). The hadronic sector is described by the stiff MPA1 equation of state (EoS) and the hadron--quark transition is implemented via a Maxwell construction. Varying the asymptotic bag parameter, the vacuum shift, and the Gaussian decay parameter controlling the density dependence, we compute stellar sequences and confront them with current constraints from $2\\,M_{\\odot}$ pulsars, GW170817 tidal-deformability bounds, and NICER mass--radius credible regions. Beyond static structure (mass--radius relation, compactness, tidal Love number and tidal deformability), we analyze slow-rotation observables (moment of inertia, angular momentum, observed angular frequency) and the dynamical response through the fundamental radial mode and the quadrupolar non-radial $f$-mode. We find that the bag-model parameters primarily act by shifting the deconfinement onset and modifying the stiffness of the post-transition branch, producing characteristic plateaus and extrema in rotational quantities around the transition and a pronounced post-transition enhancement in the squared fundamental radial frequency before it vanishes at the maximum mass. These correlated trends highlight which measurements are most sensitive to the presence and growth of a quark core in density-dependent bag-model HSs.",
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "url": "http://arxiv.org/abs/2612.11840v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11840v1"
     },
     {
       "source": "arxiv",
