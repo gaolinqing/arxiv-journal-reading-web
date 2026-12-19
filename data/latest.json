@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T05:31:56+00:00",
-  "local_date": "2026-12-18",
+  "generated_at": "2026-12-19T05:23:32+00:00",
+  "local_date": "2026-12-19",
   "time_windows": {
-    "today": "2026-12-18",
+    "today": "2026-12-19",
     "week_days": 7
   },
   "sources": {
@@ -19,7 +19,7 @@
     "prl_fallback": "Disabled by default because Crossref cannot identify the APS PRL section exactly."
   },
   "warnings": [
-    "PRL is manual: APS blocks scripted access (HTTP Error 403: Forbidden). Open the PRL source directly: https://journals.aps.org/prl/recent?toc_section%5B%5D=cosmology-astrophysics-and-gravitation"
+    "PRL is manual: APS blocks scripted access (APS PRL page returned a Cloudflare challenge instead of article HTML.). Open the PRL source directly: https://journals.aps.org/prl/recent?toc_section%5B%5D=cosmology-astrophysics-and-gravitation"
   ],
   "papers": [
     {
@@ -4781,210 +4781,6 @@
     },
     {
       "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.20294v1",
-      "title": "Astroparticle propagation in Lorentz-violating theories: interaction threshold effects",
-      "authors": [
-        "Rafael Alves Batista"
-      ],
-      "abstract": "High-energy gamma rays, neutrinos, and cosmic rays allow us to test Lorentz symmetry through their interactions and propagation over astrophysical distances. In these notes, based on lectures delivered at the school ''Searching for Quantum Gravity in the Sky'', in Bad Honnef, Germany, I present a pedagogical introduction to interaction thresholds and their role in quantum gravity phenomenology. I begin with the conventional description of particle interactions and propagation, then examine how deviations from Lorentz symmetry and special-relativistic kinematics can alter scattering thresholds, open new decay channels, or suppress otherwise allowed processes. I consider both generic models with Lorentz invariance violation (LIV) and models of deformed special relativity (DSR), explaining how their different treatments of the energy-momentum dispersion relation and conservation enter in these calculations. I then discuss how this affects astrophysical observations, focusing on how to connect the theoretical predictions with astrophysical observations. Ultimately, these notes explain why threshold effects can be sensitive probes of departures from standard relativity, how to compute them, and what they can (and cannot) tell us about Lorentz symmetry.",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
-      "url": "http://arxiv.org/abs/2612.20294v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.20294v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.20262v2",
-      "title": "A sodium-rich star orbiting the nearest known neutron star candidate",
-      "authors": [
-        "Cheyanne Shariat",
-        "Kareem El-Badry",
-        "Leonardo Betancourt",
-        "Sahar Shahaf",
-        "Hans-Walter Rix"
-      ],
-      "abstract": "We present the discovery of Salina 1, a neutron star (NS) candidate orbiting a nearby Sun-like star (HD 165353). At a distance of just 250 light-years ($d=76.83\\pm0.07$ pc), Salina 1 is the nearest known NS candidate. We identified the system in a search for compact objects using Gaia DR4 astrometry. A joint fit of the Gaia astrometry and radial velocities reveals an eccentric ($e\\approx0.5$), decade-long ($P=9.7$ yr) orbit, longer than those of previously reported Gaia NS candidates. For a luminous-star mass of $0.90\\pm0.05\\,M_\\odot$, we infer a companion mass of $1.43\\pm0.04\\,M_\\odot$. The companion is dark, contributing less than 2.3% of the luminous star's $G$-band flux (95% confidence). A dark companion of this mass in such an eccentric orbit is most naturally explained by an NS. The luminous G-type star has an ordinary temperature ($T_{\\rm eff}\\approx5790$ K) and metallicity ($[{\\rm Fe/H}]=-0.20$), but its radius ($0.82\\,R_\\odot$) is $\\approx$20% smaller than those of similar field dwarfs. It is also strongly enriched in sodium ($[{\\rm Na/Fe}]=+0.33\\pm0.08$) and rubidium ($[{\\rm Rb/Fe}]=+0.27\\pm0.05$), while its carbon, oxygen and other elements are typical. These excesses may reflect accretion of material from the NS progenitor. Such material could also be helium-rich, potentially explaining the small radius of the luminous star. The proximity of Salina 1 suggests that wide NS binaries are common in the Galaxy, and the abundances of their luminous stars offer a promising path to understanding how these binaries form.",
-      "published": "2026-12-12",
-      "updated": "2026-12-15",
-      "url": "http://arxiv.org/abs/2612.20262v2",
-      "pdf_url": "https://arxiv.org/pdf/2612.20262v2"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.20235v1",
-      "title": "Numerous Energetic-Particle Injections into the Solar Wind",
-      "authors": [
-        "Bin Chen",
-        "Surajit Mondal",
-        "Meiqi Wang",
-        "Peijin Zhang",
-        "Dale E. Gary",
-        "Anastasia Kuske",
-        "Cooper Downs",
-        "Sijie Yu",
-        "Christina Cohen",
-        "Gelu Nita",
-        "Gregg Hallinan",
-        "Marin Anderson",
-        "Judd D. Bowman",
-        "Ruby Byrne",
-        "Morgan Catha",
-        "Xingyao Chen",
-        "Sherry Chhabra",
-        "Larry D'Addario",
-        "Ivey Davis",
-        "Jayce Dowell",
-        "Katherine Elder",
-        "Charlie Harnach",
-        "Greg Hellbourg",
-        "Jack Hickish",
-        "Rick Hobbs",
-        "David Hodge",
-        "Mark Hodges",
-        "Yuping Huang",
-        "Andrea Isella",
-        "Daniel C. Jacobs",
-        "Ghislain Kemby",
-        "John T. Klinefelter",
-        "Matthew Kolopanis",
-        "Nikita Kosogorov",
-        "James Lamb",
-        "Casey Law",
-        "Nivedita Mahesh",
-        "Brian O'Donnell",
-        "Kathryn Plant",
-        "Corey Posner",
-        "Travis Powell",
-        "Vinand Prayag",
-        "Andres Rizo",
-        "Andrew Romero-Wolf",
-        "Jun Shi",
-        "Greg Taylor",
-        "Jordan Trim",
-        "Mike Virgin",
-        "Akshatha Vydula",
-        "Sandy Weinreb",
-        "David Woody"
-      ],
-      "abstract": "How the solar wind is heated to over a million degrees and accelerated to supersonic speeds remains an unresolved problem. One promising mechanism invokes numerous small-scale energy release events driven by interchange reconnection between open and closed magnetic field lines in the solar corona, yet direct evidence for their ubiquity and particle-acceleration nature has remained elusive. Here, using sensitive radio imaging spectroscopy, we detect thousands of faint type III radio bursts, occurring at rates of approximately 500 per hour during otherwise quiescent periods. These bursts trace outward-propagating energetic-electron beams whose source regions lie near modeled open-closed magnetic boundaries. Parker Solar Probe observations reveal energetic particles and enhanced electron plasma-wave activity in the near-Sun solar wind while the spacecraft is magnetically connected to one of the burst-producing regions. Together, these observations support a scenario in which frequent, small-scale particle-acceleration events associated with interchange reconnection provide a pervasive channel for energetic-particle injection into the solar wind.",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
-      "url": "http://arxiv.org/abs/2612.20235v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.20235v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.20102v1",
-      "title": "Fast Flavor Conversion: Pendulum Breakup, Depolarization Window, and End State",
-      "authors": [
-        "Basudeb Dasgupta"
-      ],
-      "abstract": "Simulations of dense neutrino gases with an angular crossing show either a flavor pendulum or a steady depolarized end state. We relate the two within one picture, in which each neutrino is a spin driven by the unstable modes of the transverse flavor field. The pendulum breaks, as we show for two beams, because it waits near its unstable state for most of each period while every other band mode grows at its linear rate. At each swing a sideband retains a seed-independent fraction of its gain, which we obtain exactly for a small seed, since the two-beam equations are integrable. Two beams appear only to dephase, and we believe that they cannot strictly depolarize. At second order in the waves, Fermi's golden rule for driven spins gives the quasi-linear relaxation rate of the lepton number at each velocity, for any phases of the waves. A velocity continuum can depolarize subject to a window criterion, set by the overlap of the box modes and the spread of resonant velocities, that we estimate for a weak instability. In simulations followed to $tγ_{\\max}=150$, relaxation generally needs several band modes, and well within the window criterion every simulation of a weak instability at a shallow crossing relaxes on time average. For a weak instability at a shallow crossing the end state follows in closed form from the initial distribution. It agrees with the relaxed simulations to a few percent, and to about 5-10% for deep crossings or strong instabilities, which lie beyond its assumptions.",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
-      "url": "http://arxiv.org/abs/2612.20102v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.20102v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.20101v1",
-      "title": "Why Fast Flavor Waves Depolarize",
-      "authors": [
-        "Basudeb Dasgupta"
-      ],
-      "abstract": "Simulations of dense neutrino gases with an angular crossing, as in supernovae and neutron-star mergers, find either an oscillating flavor pendulum or a steady depolarized end state. We connect the two by picturing each neutrino as a spin driven by waves of the transverse flavor field. The pendulum breaks because unstable modes grow while it waits near the top, as we show for two velocity beams. Two beams are integrable and, we argue, only dephase, whereas a velocity continuum can depolarize, subject to a window criterion that we estimate. For a weak instability at a shallow crossing, the end state follows in closed form from the initial distribution.",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
-      "url": "http://arxiv.org/abs/2612.20101v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.20101v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.20075v1",
-      "title": "Rotating Stars in the Uniform Density Approximation",
-      "authors": [
-        "G. S. Bisnovatyi-Kogan",
-        "E. A. Patraman"
-      ],
-      "abstract": "Models of rotating stars are calculated in the approximation of a uniform density distribution. The star is considered to be a rigidly rotating spheroid. For an approximate consideration of homogeneous isentropic stars, a variational method was used, on the basis of which the points of loss of stability of the stars were calculated. The study of the equilibrium and stability of stars was conducted taking into account the small effects of general relativity (GR). The critical entropy values of a rotating star, depending on the stellar mass, differ from those for the spherically symmetric non-rotating case considered earlier by no more than 33$\\%$. This value is obtained for the ellipsoidal axis ratio of k = c/a = 0.668, corresponding to the limiting rigid-body rotation velocity of a polytropic star with n = 3. The critical parameters and lifetimes of rotating supermassive stars have been calculated analytically. Stabilization due to rotation results in pair production ceasing to play a role in the loss of stability.",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
-      "url": "http://arxiv.org/abs/2612.20075v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.20075v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.19885v1",
-      "title": "EHT-multi-wavelength campaigns on AGN involving gamma-ray observatories",
-      "authors": [
-        "Anna Luashvili",
-        "H. E. S. S. Collaboration",
-        "EHT-MWL Science Working Group"
-      ],
-      "abstract": "Since 2019, the Event Horizon Telescope (EHT) Collaboration has released the first horizon-scale images of M 87* and Sgr A*, two primary EHT targets and the only systems resolved at horizon scales so far, while the innermost jet regions of a few (other) AGN have been explored at unprecedented angular resolution. EHT campaigns are accompanied by extensive multi-wavelength (MWL) observations, from radio up to high-energy (HE; >100 MeV) and very-high-energy (VHE; >100 GeV) $γ$-rays. Combining EHT's direct horizon-scale imaging and polarization power with broadband MWL light curves and spectral energy distributions (SEDs) offers a unique opportunity to investigate the origin of the variable high-energy emission, the particle acceleration processes at play in the near-horizon plasma, and the disc-jet connection in general. H.E.S.S. has actively participated in these campaigns, along with other VHE $γ$-ray observatories. This contribution summarizes the lessons learned from past campaigns on M 87 and the archetypal blazar 3C 279, with an emphasis on their (V)HE $γ$-ray behaviours. The April 2017 3C 279 campaign combined $\\sim$20 $μ$as EHT imaging with an extensive MWL data set, in which a core flux increase was seen, consistent in time with a superluminal knot ejection and a record optical-UV flaring event in late March. A turbulent multi-zone jet model reproduces much of this behaviour, although alternative mechanisms remain possible. For M 87, multi-year EHT observations now span very different $γ$-ray states of the source, from the historically low state of 2017 to the VHE $γ$-ray flare of 2018. M 87 and 3C 279 are known for bright VHE $γ$-ray flares, and 3C 279 has shown some of the brightest HE $γ$-ray flares observed with Fermi-LAT. Together, they provide a valuable foundation for population studies of the growing sample of EHT-MWL targets.",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
-      "url": "http://arxiv.org/abs/2612.19885v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.19885v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.19825v1",
-      "title": "Prospects for isotope spectroscopy of ultra-heavy cosmic rays with a segmented silicon telescope: the SuperTIGER excess near the second r-process peak",
-      "authors": [
-        "Andrei Azhakin",
-        "Ilya Kudryashov"
-      ],
-      "abstract": "We simulate a ten-year search for isotope anomalies near the second r-process peak with a tonne-scale segmented silicon telescope operating at the Sun-Earth L1 point and using the energy-loss method of the Cosmic Ray Isotope Spectrometer (CRIS). The widths of the reconstructed mass peaks depend on fluctuations in the energy deposited along each ion's track, so we model these fluctuations with CCGeant4. This new heavy-ion transport package tracks charge exchange and includes relativistic corrections to the production of δ electrons. Accounting for both effects is crucial to predicting how well the telescope can resolve neighbouring heavy isotopes. If r-process ejecta from a young nearby source account for the SuperTIGER excess near the second r-process peak relative to the trend for lighter volatile elements, the isotope ratios of tellurium, iodine and xenon each differ from the Galactic reference by at least 3σ in every simulated mission.",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
-      "url": "http://arxiv.org/abs/2612.19825v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.19825v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv astro-ph.HE",
-      "category": "astro-ph.HE",
-      "source_url": "https://arxiv.org/list/astro-ph.HE/recent",
-      "id": "arXiv:2612.19587v1",
-      "title": "Probing beyond-Kerr spacetimes with gravitational waves from extreme mass-ratio inspirals",
-      "authors": [
-        "Shammi Tahura",
-        "Asad Mahdi",
-        "Kent Yagi"
-      ],
-      "abstract": "Extreme mass-ratio inspirals are key sources for the future space-based gravitational-wave detector LISA. They offer a unique opportunity to probe the geometry around supermassive black holes, which enables tests of beyond-Kerr black hole models. For such tests, a theory-agnostic approach is advantageous as it allows one to investigate multiple black hole models simultaneously in a single framework. In this work, we study a parametrized beyond-Kerr spacetime that is asymptotically flat, preserves Kerr symmetries, and can be mapped to several known black hole spacetimes in the literature. Black hole perturbation equations for the parameterized beyond-Kerr spacetime admit radial and angular separability, leading to Teukolsky-like equations. We generalize the Sasaki-Nakamura formulation to such a spacetime to recast the radial perturbation equation into one with a short-range potential, and calculate energy fluxes through the horizon and at infinity. We then implement such fluxes to evolve adiabatic inspirals and compute the accumulated gravitational-wave dephasing relative to Kerr. Requiring a one-radian dephasing as a threshold for detectability, we derive projected constraints on several beyond-Kerr black hole spacetime models, namely braneworld, Bardeen, Hayward, and Ghosh black holes. We find that these projected bounds are typically one to three orders of magnitude stronger than existing bounds from radio, X-ray, and gravitational-wave observations. These results demonstrate the strong potential of LISA to probe deviations from Kerr through observations of extreme-mass-ratio inspirals.",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
-      "url": "http://arxiv.org/abs/2612.19587v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.19587v1"
-    },
-    {
-      "source": "arxiv",
       "source_label": "arXiv hep-ph",
       "category": "hep-ph",
       "source_url": "https://arxiv.org/list/hep-ph/recent",
@@ -5989,23 +5785,6 @@
       "source_label": "arXiv hep-ph",
       "category": "hep-ph",
       "source_url": "https://arxiv.org/list/hep-ph/recent",
-      "id": "arXiv:2612.27372v1",
-      "title": "Positive Smeared Matrix Elements at Next-to-Leading Order",
-      "authors": [
-        "Rikab Gambhir",
-        "Andrew J. Larkoski"
-      ],
-      "abstract": "Negative and high variance weights pose a challenge for the efficient simulation of particle collider events at higher orders in perturbation theory. Several methods for reducing or even eliminating negative event weights have been proposed, including resampling techniques that involve summing or ``smearing over'' nearby events on phase space to ensure positivity. We introduce an event smearing algorithm, based on the recently-introduced Spectral Energy Mover's Distance metric, that exploits the universality of soft and collinear divergences in quantum chromodynamics, explicitly calculating all necessary components for a next-to-leading order event generator. Our method differs from past proposals which have typically used machine learning algorithms to perform the resampling of the data ensemble, but without directly enforced physics constraints, and our approach can be viewed as the theoretical limit of cell resampling techniques. We are able to show that, while the effect of this smearing does introduce small bias in the now-positive event weights, this bias is suppressed by powers of the smearing radius and expected to be comparable to or smaller than the NNLO correction. We demonstrate this procedure in two- and three-jet events in $e^+e^-$ collisions, and provide first results for its extension to the smearing of events at next-to-next-to-leading order.",
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "url": "http://arxiv.org/abs/2612.27372v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27372v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv hep-ph",
-      "category": "hep-ph",
-      "source_url": "https://arxiv.org/list/hep-ph/recent",
       "id": "arXiv:2612.27371v1",
       "title": "On the observation of the Migdal effect with neutral probes, or lack thereof",
       "authors": [
@@ -6020,6 +5799,23 @@
       "updated": "2026-12-16",
       "url": "http://arxiv.org/abs/2612.27371v1",
       "pdf_url": "https://arxiv.org/pdf/2612.27371v1"
+    },
+    {
+      "source": "arxiv",
+      "source_label": "arXiv hep-ph",
+      "category": "hep-ph",
+      "source_url": "https://arxiv.org/list/hep-ph/recent",
+      "id": "arXiv:2612.27372v1",
+      "title": "Positive Smeared Matrix Elements at Next-to-Leading Order",
+      "authors": [
+        "Rikab Gambhir",
+        "Andrew J. Larkoski"
+      ],
+      "abstract": "Negative and high variance weights pose a challenge for the efficient simulation of particle collider events at higher orders in perturbation theory. Several methods for reducing or even eliminating negative event weights have been proposed, including resampling techniques that involve summing or ``smearing over'' nearby events on phase space to ensure positivity. We introduce an event smearing algorithm, based on the recently-introduced Spectral Energy Mover's Distance metric, that exploits the universality of soft and collinear divergences in quantum chromodynamics, explicitly calculating all necessary components for a next-to-leading order event generator. Our method differs from past proposals which have typically used machine learning algorithms to perform the resampling of the data ensemble, but without directly enforced physics constraints, and our approach can be viewed as the theoretical limit of cell resampling techniques. We are able to show that, while the effect of this smearing does introduce small bias in the now-positive event weights, this bias is suppressed by powers of the smearing radius and expected to be comparable to or smaller than the NNLO correction. We demonstrate this procedure in two- and three-jet events in $e^+e^-$ collisions, and provide first results for its extension to the smearing of events at next-to-next-to-leading order.",
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "url": "http://arxiv.org/abs/2612.27372v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27372v1"
     },
     {
       "source": "arxiv",
@@ -6063,25 +5859,6 @@
       "source_label": "arXiv hep-ph",
       "category": "hep-ph",
       "source_url": "https://arxiv.org/list/hep-ph/recent",
-      "id": "arXiv:2612.27350v1",
-      "title": "Theory Space of Semi-visible Jets",
-      "authors": [
-        "Austin Batz",
-        "Timothy Cohen",
-        "Giulio Alvise Dainelli",
-        "Simon Knapen"
-      ],
-      "abstract": "We systematically survey the models that result in semi-visible jet signatures. Many semi-visible jet benchmarks assume light dark pions whose dominant Standard Model decay mode is to quarks and gluons, yielding signatures that are especially difficult to find at the LHC. We show that this ``worst case'' scenario requires non-trivial top-down model-building and derive the minimum dark pion mass that is necessary for prompt decays, given different portal interactions (typically ~3 to 10 GeV). We also show how dark flavor symmetries restrict the attainable invisible fraction r_inv. We argue that the simplest model with light and prompt dark pions involves decays to dark photons through a chiral anomaly in the dark sector. This motivates prioritizing a search strategy that capitalizes on the resulting lepton-enriched signature by including muon multiplicity as an additional handle.",
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "url": "http://arxiv.org/abs/2612.27350v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27350v1"
-    },
-    {
-      "source": "arxiv",
-      "source_label": "arXiv hep-ph",
-      "category": "hep-ph",
-      "source_url": "https://arxiv.org/list/hep-ph/recent",
       "id": "arXiv:2612.27342v1",
       "title": "Dark Matter from a Second-Order Phase Transition",
       "authors": [
@@ -6119,19 +5896,19 @@
       "source_label": "arXiv hep-ph",
       "category": "hep-ph",
       "source_url": "https://arxiv.org/list/hep-ph/recent",
-      "id": "arXiv:2612.27343v1",
-      "title": "Constraining High-Scale $U(1)$ Phase Transitions with LIGO--Virgo--KAGRA O1--O4a data",
+      "id": "arXiv:2612.27350v1",
+      "title": "Theory Space of Semi-visible Jets",
       "authors": [
-        "Wan-Zhe Feng",
-        "Huai-Ke Guo",
-        "Sheng-Jie Liu",
-        "Ru-Han Rao"
+        "Austin Batz",
+        "Timothy Cohen",
+        "Giulio Alvise Dainelli",
+        "Simon Knapen"
       ],
-      "abstract": "We investigate the stochastic gravitational wave background from supercooled first-order phase transitions in $U(1)$ gauge extensions of the Standard Model, focusing on the $U(1)_x$ and $U(1)_{B-L}$ models with symmetry breaking scales of $10^6$--$10^9~{\\rm GeV}$. Using a gauge-independent formulation of low-temperature phase transitions, we obtain model-intrinsic predictions for the tunneling action and the resulting gravitational wave spectra. We identify characteristic trends in high-scale phase transitions and their gravitational wave signals, and explain their physical origins through the underlying phase transition and percolation dynamics. LIGO--Virgo--KAGRA (LVK) data provide an important probe of high-scale new physics by constraining the gravitational wave signals produced by strong first-order phase transitions. We confront the predicted sound wave spectra with LVK O1--O4a data through a Bayesian analysis that jointly models the phase transition signal and a background from unresolved compact binary coalescences. Comparing the predicted peak amplitudes and frequencies with the resulting $95\\%$ credible region yields constraints on the macroscopic transition parameters and microscopic model parameters, excluding a subset of strong supercooled transitions within the explored ranges. For representative benchmarks, conventional gauge-dependent calculations, including those in Landau gauge, can lead to different conclusions regarding exclusion by the LVK data, underscoring the importance of the gauge-independent formulation. Our results demonstrate the reach of current gravitational wave observations into high-scale gauge sectors and provide benchmarks with weaker signals for future tests by the Einstein Telescope and Cosmic Explorer.",
+      "abstract": "We systematically survey the models that result in semi-visible jet signatures. Many semi-visible jet benchmarks assume light dark pions whose dominant Standard Model decay mode is to quarks and gluons, yielding signatures that are especially difficult to find at the LHC. We show that this ``worst case'' scenario requires non-trivial top-down model-building and derive the minimum dark pion mass that is necessary for prompt decays, given different portal interactions (typically ~3 to 10 GeV). We also show how dark flavor symmetries restrict the attainable invisible fraction r_inv. We argue that the simplest model with light and prompt dark pions involves decays to dark photons through a chiral anomaly in the dark sector. This motivates prioritizing a search strategy that capitalizes on the resulting lepton-enriched signature by including muon multiplicity as an additional handle.",
       "published": "2026-12-16",
       "updated": "2026-12-16",
-      "url": "http://arxiv.org/abs/2612.27343v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27343v1"
+      "url": "http://arxiv.org/abs/2612.27350v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27350v1"
     },
     {
       "source": "arxiv",
@@ -6149,6 +5926,25 @@
       "updated": "2026-12-16",
       "url": "http://arxiv.org/abs/2612.27336v1",
       "pdf_url": "https://arxiv.org/pdf/2612.27336v1"
+    },
+    {
+      "source": "arxiv",
+      "source_label": "arXiv hep-ph",
+      "category": "hep-ph",
+      "source_url": "https://arxiv.org/list/hep-ph/recent",
+      "id": "arXiv:2612.27343v1",
+      "title": "Constraining High-Scale $U(1)$ Phase Transitions with LIGO--Virgo--KAGRA O1--O4a data",
+      "authors": [
+        "Wan-Zhe Feng",
+        "Huai-Ke Guo",
+        "Sheng-Jie Liu",
+        "Ru-Han Rao"
+      ],
+      "abstract": "We investigate the stochastic gravitational wave background from supercooled first-order phase transitions in $U(1)$ gauge extensions of the Standard Model, focusing on the $U(1)_x$ and $U(1)_{B-L}$ models with symmetry breaking scales of $10^6$--$10^9~{\\rm GeV}$. Using a gauge-independent formulation of low-temperature phase transitions, we obtain model-intrinsic predictions for the tunneling action and the resulting gravitational wave spectra. We identify characteristic trends in high-scale phase transitions and their gravitational wave signals, and explain their physical origins through the underlying phase transition and percolation dynamics. LIGO--Virgo--KAGRA (LVK) data provide an important probe of high-scale new physics by constraining the gravitational wave signals produced by strong first-order phase transitions. We confront the predicted sound wave spectra with LVK O1--O4a data through a Bayesian analysis that jointly models the phase transition signal and a background from unresolved compact binary coalescences. Comparing the predicted peak amplitudes and frequencies with the resulting $95\\%$ credible region yields constraints on the macroscopic transition parameters and microscopic model parameters, excluding a subset of strong supercooled transitions within the explored ranges. For representative benchmarks, conventional gauge-dependent calculations, including those in Landau gauge, can lead to different conclusions regarding exclusion by the LVK data, underscoring the importance of the gauge-independent formulation. Our results demonstrate the reach of current gravitational wave observations into high-scale gauge sectors and provide benchmarks with weaker signals for future tests by the Einstein Telescope and Cosmic Explorer.",
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "url": "http://arxiv.org/abs/2612.27343v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27343v1"
     },
     {
       "source": "arxiv",
